@@ -1,0 +1,43 @@
+00_opiumbaby|homixide 31  =>  {
+  id: '00_opiumbaby|homixide 31',
+  follower: '00_opiumbaby',
+  followee: 'homixide 31'
+}
+adslib|morqd  =>  { followee: 'morqd', id: 'adslib|morqd', follower: 'adslib' }
+gg|morqd  =>  { follower: 'gg', id: 'gg|morqd', followee: 'morqd' }
+hands|2iq  =>  { followee: '2iq', follower: 'hands', id: 'hands|2iq' }
+hands|44oway_  =>  { followee: '44oway_', id: 'hands|44oway_', follower: 'hands' }
+hands|adslib  =>  { id: 'hands|adslib', followee: 'adslib', follower: 'hands' }
+hands|ccyyo  =>  { follower: 'hands', followee: 'ccyyo', id: 'hands|ccyyo' }
+hands|dmtennisman  =>  { follower: 'hands', id: 'hands|dmtennisman', followee: 'dmtennisman' }
+hands|imkyvu.  =>  { id: 'hands|imkyvu.', follower: 'hands', followee: 'imkyvu.' }
+hands|kai cenat  =>  { followee: 'kai cenat', follower: 'hands', id: 'hands|kai cenat' }
+hands|l0llyp0pguap  =>  {
+  followee: 'l0llyp0pguap',
+  id: 'hands|l0llyp0pguap',
+  follower: 'hands'
+}
+hands|me  =>  { followee: 'me', id: 'hands|me', follower: 'hands' }
+hands|morqd  =>  { follower: 'hands', id: 'hands|morqd', followee: 'morqd' }
+hands|soldier  =>  { follower: 'hands', id: 'hands|soldier', followee: 'soldier' }
+hands|tim scrim  =>  { follower: 'hands', id: 'hands|tim scrim', followee: 'tim scrim' }
+hands|xboki  =>  { follower: 'hands', id: 'hands|xboki', followee: 'xboki' }
+hypxrr|homixide 31  =>  {
+  follower: 'hypxrr',
+  followee: 'homixide 31',
+  id: 'hypxrr|homixide 31'
+}
+hypxrr|l0llyp0pguap  =>  {
+  id: 'hypxrr|l0llyp0pguap',
+  followee: 'l0llyp0pguap',
+  follower: 'hypxrr'
+}
+iann_|adslib  =>  { id: 'iann_|adslib', follower: 'iann_', followee: 'adslib' }
+iann_|morqd  =>  { followee: 'morqd', id: 'iann_|morqd', follower: 'iann_' }
+iann_|soldier  =>  { follower: 'iann_', id: 'iann_|soldier', followee: 'soldier' }
+me|morqd  =>  { id: 'me|morqd', followee: 'morqd', follower: 'me' }
+morqd|2iq  =>  { followee: '2iq', id: 'morqd|2iq', follower: 'morqd' }
+morqd|adslib  =>  { id: 'morqd|adslib', followee: 'adslib', follower: 'morqd' }
+morqd|hands  =>  { id: 'morqd|hands', followee: 'hands', follower: 'morqd' }
+morqd|me  =>  { id: 'morqd|me', followee: 'me', follower: 'morqd' }
+morqd|vl  =>  { follower: 'morqd', followee: 'vl', id: 'morqd|vl' }
